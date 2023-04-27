@@ -50,22 +50,26 @@ else: print("Menor de idade")
 
 https://github.com/enthony17/Devil-s-Notebook/blob/main/consultordeidade.py
 
-3 - Game RENPY Questões:
+Questões:
 
-3.1 - O que é RENPY?
+3.1 ** O que é RENPY?**
 
-R:Resumindo, Ren'Py é um engine para a criação de Visual Novels baseado em Python. Ele permite que você use imagens, músicas e palavras para contar sua história. Contando com um dos melhores e mais personalizáveis sistemas de criação existentes, ele é a ferramenta perfeita para dar asas à sua imaginação.
+R: Renpy é uma Engine(biblioteca) para criação de games do tipo visual novel, utiliza a linguagem python
 
 3.2 - Como Fazemos para instalar e criar um novo jogo no RENPY?
 
-R:Para instalar é necessário ir ao site oficial para baixar o engine, depois extraiu o arquivo e entro no programa. Para criar um jogo novo você terá que abrir o engine, selecionar a linguagem, depois selecionar a opação criar um novo projeto, dá nome ao projeto selecionar a resolução do jogo e depois as cores do desgine e pronto seu projeto ta criado.
+R: acessamos o site oficial do renpy, realizamos o download, em seguida, descompactamos a pasta zip do jogo, e instalamos, , descompactada e mandamos a pasta game para um pasta vazia em seguida, entramos na pasta renpy.exe e passamos pelas configurações iniciais, clicamos em criar novo projeto e seguimos os passos que é pedido um dos passos é selecionar uma pasta ( no caso a que criamos e jogamos a pasta game dentro), abrimos a pasta criada no vs code estúdio, lá é possível fazer as mudanças e os acréscimos no game.
 
 3.3 - Qual o comando para criar um novo personagem?
 
-R: define x = Character("").
+R: define i = Character('nome')
+ define s = Character('nome')
 
 3.4 - Como exibir a fala do personagem?
 
-R: x "".
+R: é preciso anunciar qual personagem vai falar usando comando:
 
-***
+show  nome do personagem
+em seguida digitar o "Character " que define o personagem e na mesma linha escrever dentro de aspas a fala
+
+[ Add a custom footer](https://github.com/profedney/cadpython/wiki/_new?wiki%5Bname%5D=_Footer)
