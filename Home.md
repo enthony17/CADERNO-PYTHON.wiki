@@ -34,7 +34,7 @@ Para sair do prompt do python digitar:
 
 2 - Exercicios de programação
 
-1 - Faça um programa que receba a como entrada dois números inteiros e faça a multiplicação entre esses dois números
+2.1 - Faça um programa que receba a como entrada dois números inteiros e faça a multiplicação entre esses dois números
 
 print("Bem vindo ao multiplicador") num1=int(input("digite um numero inteiro: ")) num2=int(input("digite outro numero inteiro: ")) result=num1*num2 print("O resultado da multiplicação é : " ,result)
 
@@ -50,7 +50,10 @@ else: print("Menor de idade")
 
 https://github.com/enthony17/Devil-s-Notebook/blob/main/consultordeidade.py
 
-Questões:
+3 Questões:
+***
+
+
 
 3.1 ** O que é RENPY?**
 
