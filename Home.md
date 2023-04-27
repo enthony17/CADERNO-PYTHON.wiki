@@ -32,15 +32,15 @@ Para sair do prompt do python digitar:
 
 `Identação` no python(TAB) significa um bloco de código, em outras linguagens de programação usa-se {} em python usa-se a identação(TAB)
 
-2 - Exercicios de programação
+## 2 - Exercicios de programação
 
-2.1 - Faça um programa que receba a como entrada dois números inteiros e faça a multiplicação entre esses dois números
+## 2.1 - Faça um programa que receba a como entrada dois números inteiros e faça a multiplicação entre esses dois números
 
 print("Bem vindo ao multiplicador") num1=int(input("digite um numero inteiro: ")) num2=int(input("digite outro numero inteiro: ")) result=num1*num2 print("O resultado da multiplicação é : " ,result)
 
 https://github.com/enthony17/Devil-s-Notebook/blob/main/multiplicador.py
 
-2.2 - Faça um programa que pergunte ao usuario sua idade, o programa responde se ele é de maior ou menor de idade
+## 2.2 - Faça um programa que pergunte ao usuario sua idade, o programa responde se ele é de maior ou menor de idade
 
 idade=int(input("Qual sua idade: "))
 
