@@ -55,7 +55,7 @@ https://github.com/enthony17/Devil-s-Notebook/blob/main/consultordeidade.py
 
 
 
-## 3.1 ** O que é RENPY?**
+## 3.1  O que é RENPY?
 
 R: Renpy é uma Engine(biblioteca) para criação de games do tipo visual novel, utiliza a linguagem python
 
