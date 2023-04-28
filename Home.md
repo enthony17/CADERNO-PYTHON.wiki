@@ -76,6 +76,9 @@ show  nome do personagem
 em seguida digitar o "Character " que define o personagem e na mesma linha escrever dentro de aspas a fala.
 
 ## 4 - Menu interativo RENPY
+
+***
+
 ## 4.1 - Descreva como Criar um menu interativo na Engine RENPY, mostre um exemplo de código:
 
 R:
